@@ -353,7 +353,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"app_guid\": \"08172714-ff65-40cb-aac3-a0f6ede8cb67\",\n    \"name\": \"the-hive.dessy.one\",\n    \"configuration\": {\n        \"base_url\": \"{{SERVER}}:9000\",\n        \"api_key\": \"9w5Rb3imr9n7A2WGx/e0VYKJTPaH/wP8\",\n        \"verify_server_cert\": false,\n        \"timezone\": \"Europe/Brussels\"\n    }\n}",
+					"raw": "{\n    \"app_guid\": \"08172714-ff65-40cb-aac3-a0f6ede8cb67\",\n    \"name\": \"thehive\",\n    \"configuration\": {\n        \"base_url\": \"{{SERVER}}:9000\",\n        \"api_key\": \"{{THEHIVE_API_KEY}}\",\n        \"verify_server_cert\": false,\n        \"timezone\": \"Europe/Brussels\"\n    }\n}",
 					"options": {
 						"raw": {
 							"language": "json"
