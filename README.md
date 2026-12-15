@@ -1,5 +1,15 @@
 # The Hive and Cortex
 
+> **ARCHIVED / UNMAINTAINED.** This repository was a 2022-2024 proof of concept
+> for a Splunk SOAR demonstration and is no longer maintained. The pinned images
+> (Elasticsearch 7.11.1, Cortex 3.1.7, TheHive 5.2) are outdated and the stack
+> is insecure by design (all ports bound to `0.0.0.0`, Elasticsearch security
+> disabled, Docker socket mounted into Cortex). Do not use it outside an
+> isolated lab.
+>
+> API keys were previously committed to this repository and remain visible in
+> its git history. Treat them as compromised and never reuse them.
+
 This project was initiated to support a demonstration of Splunk SOAR integration
 with Cortex and TheHive.
 
